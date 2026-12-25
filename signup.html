@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Your Account - Student Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="brand-panel" aria-label="Student Marketplace information">
+      <a class="mini-logo" href="index.html" aria-label="Student Marketplace home">
+        <span class="logo-mark">🎓</span>
+        <strong>STUDENT<br>MARKETPLACE</strong>
+      </a>
+      <h1>STUDENT<br><span>MARKETPLACE</span></h1>
+      <p class="tagline">Everything students need,<br>all in one place.</p>
+      <div class="feature-list">
+        <div class="feature"><span>▣</span><p><strong>Wide Range</strong><small>Books, gadgets and study essentials</small></p></div>
+        <div class="feature"><span>✓</span><p><strong>Best Quality</strong><small>Carefully selected products</small></p></div>
+        <div class="feature"><span>◇</span><p><strong>Student Friendly</strong><small>Affordable prices for everyone</small></p></div>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-heading">
+        <h2>Create Your Account</h2>
+        <p>Join student marketplace and get started</p>
+      </div>
+      <form id="signup-form" class="auth-form signup-form" novalidate>
+        <h3>Sign up</h3>
+        <div class="field-grid">
+          <label class="field">
+            <span>Full Name</span>
+            <input type="text" name="fullName" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span>Phone Number</span>
+            <input type="tel" name="phone" autocomplete="tel" required>
+          </label>
+        </div>
+        <label class="field">
+          <span>Email Address</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" name="password" autocomplete="new-password" required minlength="6">
+        </label>
+        <label class="field">
+          <span>Confirm Password</span>
+          <input type="password" name="confirmPassword" autocomplete="new-password" required>
+        </label>
+        <p class="form-error" aria-live="polite"></p>
+        <button class="primary-button" type="submit">Create Account</button>
+        <p class="auth-switch">Already have an account? <a href="signin.html">Sign in</a></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
