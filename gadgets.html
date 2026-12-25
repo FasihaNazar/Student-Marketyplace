@@ -3,12 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buyer Marketplace - Student Marketplace</title>
+  <title>Gadgets - Student Marketplace</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="role-page">
-  <main class="role-main">
-    <header class="role-heading"><h1>STUDENT <span>MARKETPLACE</span></h1><h2>Buyer Marketplace</h2></header>
+<body class="catalog-page">
+  <header class="catalog-header">
+    <a class="round-back" href="home.html" aria-label="Back to choose role">←</a>
+    <a class="catalog-logo" href="home.html"><span>🎓</span><strong>STUDENT<br>MARKETPLACE</strong></a>
+    <h1>Student <span>Marketplace</span><small>Gadgets and study related items</small></h1>
+    <label class="catalog-search">Search <input type="search" aria-label="Search gadgets"></label>
+  </header>
+  <main class="catalog-main">
+    <a class="catalog-next" href="books.html" aria-label="Next category">→</a>
+    <section class="product-grid" aria-label="Gadgets">
+      <a class="product-card" href="product-details.html"><div class="product-image laptop">💻</div><h2>HP Probook 450</h2><p>Price: 1 lac</p></a>
+      <a class="product-card" href="product-details.html"><div class="product-image headphones">🎧</div><h2>Phillips headphones</h2><p>Price: 3500</p></a>
+      <a class="product-card" href="product-details.html"><div class="product-image macbook">💻</div><h2>Macbook</h2><p>Price: 2 lac</p></a>
+      <a class="product-card" href="product-details.html"><div class="product-image calculator">🧮</div><h2>Calculator</h2><p>Price: 2000</p></a>
+      <a class="product-card" href="product-details.html"><div class="product-image penbox">✒️</div><h2>Pen box</h2><p>Price: 500</p></a>
+    </section>
+    <nav class="pagination" aria-label="Pagination"><span>«</span><a class="active" href="#">1</a><a href="#">2</a><a href="#">3</a><span>»</span></nav>
   </main>
+  <script src="js/script.js"></script>
 </body>
 </html>

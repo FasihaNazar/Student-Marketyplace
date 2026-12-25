@@ -37,3 +37,22 @@ if (signinForm) {
     alert("Sign in successful!");
   });
 }
+
+document.querySelectorAll(".quantity button").forEach((button) => {
+  button.addEventListener("click", () => {
+    const quantity = document.querySelector("#quantity");
+    let value = Number(quantity.textContent);
+    value += button.dataset.action === "plus" ? 1 : -1;
+    quantity.textContent = Math.max(1, value);
+  });
+});
+
+document.querySelectorAll(".catalog-search").forEach((searchLabel) => {
+  const input = searchLabel.querySelector("input");
+  input.addEventListener("input", () => {
+    const query = input.value.toLowerCase();
+    document.querySelectorAll(".product-card").forEach((card) => {
+      card.hidden = !card.textContent.toLowerCase().includes(query);
+    });
+  });
+});

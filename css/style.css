@@ -344,6 +344,113 @@ a { color: inherit; }
   .signin-form h2 { margin-bottom: 55px; }
   .simple-auth { display: grid; }
   .recovery-form h2, .confirmation-form h2 { margin-bottom: 35px; }
+
+  .catalog-page { background: #edf3fb; min-height: 100vh; color: #111; }
+  .catalog-header { min-height: 145px; display: grid; grid-template-columns: 52px 210px 1fr 230px; align-items: center; gap: 18px; padding: 18px 4%; background: #eaeaff; }
+  .round-back { width: 58px; height: 58px; border: 4px solid #111; border-radius: 50%; display: grid; place-items: center; color: #111; background: #fff; text-decoration: none; font-size: 34px; }
+  .catalog-logo, .details-logo, .success-logo, .checkout-header .catalog-logo { display: flex; align-items: center; gap: 8px; color: #4935bd; text-decoration: none; font-size: 12px; line-height: 1.05; }
+  .catalog-logo span, .details-logo span, .success-logo span, .checkout-header .catalog-logo span { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: #fff; font-size: 25px; }
+  .catalog-header h1 { margin: 0; text-align: center; font-family: Georgia, serif; font-size: 38px; }
+  .catalog-header h1 span { color: #4935bd; }
+  .catalog-header h1 small { display: block; font-family: Georgia, serif; font-size: 24px; color: #111; margin-top: 5px; }
+  .catalog-search { display: flex; align-items: center; justify-content: flex-end; gap: 8px; font-family: Georgia, serif; font-size: 19px; font-style: italic; }
+  .catalog-search input { width: 60px; border: 0; border-bottom: 2px solid #111; background: transparent; }
+  .catalog-main { position: relative; max-width: 1120px; margin: 0 auto; padding: 25px 30px 55px; min-height: 650px; }
+  .catalog-next { position: fixed; right: 20px; top: 10px; z-index: 3; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 50%; background: #111; color: #fff; text-decoration: none; font-size: 34px; }
+  .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 38px 55px; }
+  .product-card { color: #111; text-decoration: none; text-align: center; }
+  .product-image { height: 190px; display: grid; place-items: center; background: #fff; border-radius: 8px; font-size: 105px; }
+  .product-card h2 { margin: 10px 0 2px; font-size: 22px; font-weight: 500; }
+  .product-card p { margin: 0; font-size: 20px; }
+  .headphones { background: #f3f3f3; }
+  .calculator { background: #95cda4; }
+  .penbox { background: #e9e2d4; }
+  .book-cover { background: #17334a; color: #f4c542; font-size: 22px; font-weight: 700; text-align: center; }
+  .book-cover.calculus { background: #b23a50; color: #fff; }
+  .book-cover.physics { background: #9b1f1f; color: #fff; }
+  .book-cover.cpp { background: #58412d; color: #fff; }
+  .book-cover.dsa { background: #d9b83e; color: #fff; }
+  .pagination { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 35px; }
+  .pagination a, .pagination span { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: #777; text-decoration: none; }
+  .pagination .active { background: #fff; color: #111; }
+  .catalog-home { display: block; text-align: center; color: #4935bd; font-size: 22px; margin-top: 35px; }
+
+  .details-page { min-height: 100vh; background: #fff; position: relative; }
+  .details-back { position: absolute; left: 0; top: 0; }
+  .details-logo { margin-left: 110px; padding-top: 12px; }
+  .details-layout { display: grid; grid-template-columns: 54% 46%; gap: 25px; max-width: 1200px; margin: 20px auto; padding: 10px 25px; }
+  .details-copy h1 { font-family: Georgia, serif; font-size: 20px; }
+  .description-note { border: 1px solid #ddd; background: #fff; padding: 8px; }
+  .description-note em { color: #ff4f72; }
+  .details-copy dl { font-family: Georgia, serif; font-size: 11px; line-height: 1.2; }
+  .details-copy dt { display: inline; font-weight: 700; }
+  .details-copy dd { display: inline; margin: 0; color: #555; }
+  .stock-message { font-size: 12px; border-bottom: 3px solid #8a85ca; width: 330px; padding-bottom: 8px; }
+  .quantity-row { display: grid; gap: 5px; }
+  .quantity { display: flex; align-items: center; gap: 18px; }
+  .quantity button { width: 28px; height: 28px; border: 1px solid #ddd; background: #fff; }
+  .add-cart { display: block; width: 70%; height: 48px; margin: 12px 0; border-radius: 5px; background: #6d28d9; color: #fff; text-decoration: none; display: grid; place-items: center; font-size: 23px; }
+  .delivery { font-family: Georgia, serif; font-size: 20px; }
+  .go-home { display: block; text-align: center; color: #4935bd; font-size: 22px; margin-top: 20px; }
+  .details-image { min-height: 420px; display: grid; place-items: center; background: #eee; border-radius: 8px; font-size: 220px; }
+
+  .checkout-page { min-height: 100vh; background: #fff; }
+  .checkout-back { position: absolute; left: 0; top: 0; z-index: 2; }
+  .checkout-header { min-height: 145px; padding: 12px 80px 10px 110px; background: #eaeaff; display: flex; align-items: center; justify-content: space-between; }
+  .checkout-header h1 { margin: 0 auto; font-family: Georgia, serif; }
+  .checkout-layout { display: grid; grid-template-columns: 52% 48%; max-width: 950px; margin: 20px auto; }
+  .checkout-form { padding: 10px 55px; }
+  .checkout-form section { margin-bottom: 20px; }
+  .checkout-form h2 { font-family: Georgia, serif; color: #555; }
+  .checkout-form input, .checkout-form select { width: 100%; height: 38px; border: 1px solid #bbb; background: #fff; margin: 4px 0; padding: 0 12px; }
+  .split-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .check-label { display: flex; align-items: center; gap: 6px; font-size: 11px; }
+  .check-label input { width: 16px; height: 16px; }
+  .pay-button { display: grid; place-items: center; height: 48px; background: #111; color: #fff; text-decoration: none; border-radius: 4px; }
+  .order-summary { padding: 50px 70px 20px 20px; color: #555; }
+  .summary-product { display: flex; align-items: center; gap: 20px; }
+  .summary-product div { width: 150px; height: 90px; background: #eee; display: grid; place-items: center; font-size: 70px; }
+  .summary-product p { display: grid; }
+  .summary-product small { margin-top: 18px; }
+  .discount { display: grid; grid-template-columns: 1fr 100px; gap: 12px; margin: 30px 0; }
+  .discount input { height: 38px; }
+  .discount button { background: #111; color: #fff; border: 0; }
+  .order-summary dl { display: grid; grid-template-columns: 1fr auto; }
+  .order-summary dd { margin: 0; }
+  .order-summary .total { font-weight: 700; }
+
+  .success-page { min-height: 100vh; background: #fff; }
+  .success-logo { padding: 25px 10%; }
+  .success-content { text-align: center; padding-top: 50px; }
+  .success-check { width: 95px; height: 95px; margin: 0 auto 35px; display: grid; place-items: center; border-radius: 50%; background: #6d28d9; color: #fff; font-size: 58px; box-shadow: 0 0 0 18px #f0ebff; }
+  .success-content h1 { color: #7771cc; margin: 0; font-size: 32px; }
+  .success-content h2 { color: #4935bd; margin: 8px 0; font-size: 30px; }
+  .success-content p { font-size: 26px; }
+  .success-content a { display: block; color: #4935bd; font-size: 30px; font-weight: 700; margin-top: 60px; }
+
+  @media (max-width: 680px) {
+    .catalog-header { grid-template-columns: 52px 1fr; padding: 12px; }
+    .catalog-header h1 { grid-column: 1 / 3; font-size: 28px; }
+    .catalog-search { grid-column: 1 / 3; justify-content: center; }
+    .catalog-logo { justify-self: start; }
+    .catalog-main { padding: 20px 14px 45px; }
+    .product-grid { grid-template-columns: repeat(2, 1fr); gap: 25px 12px; }
+    .product-image { height: 150px; font-size: 78px; }
+    .product-card h2 { font-size: 17px; }
+    .product-card p { font-size: 16px; }
+    .details-layout { grid-template-columns: 1fr; }
+    .details-image { grid-row: 1; min-height: 280px; font-size: 150px; }
+    .details-logo { margin-left: 75px; }
+    .stock-message { width: 100%; }
+    .add-cart { width: 100%; }
+    .checkout-header { padding: 12px 12px 12px 70px; }
+    .checkout-header h1 { font-size: 22px; }
+    .checkout-layout { grid-template-columns: 1fr; }
+    .checkout-form { padding: 10px 20px; }
+    .order-summary { padding: 30px 20px; }
+    .success-content { padding: 20px; }
+    .success-content p { font-size: 20px; }
+  }
   .recovery-form .field-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .dark-action, .confirmation-form .dark-action { width: 100%; }
   .role-page { overflow-y: auto; }

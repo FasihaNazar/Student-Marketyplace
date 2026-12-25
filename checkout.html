@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo Checkout - Student Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+  <a class="round-back checkout-back" href="product-details.html" aria-label="Back">←</a>
+  <header class="checkout-header">
+    <a class="catalog-logo" href="home.html"><span>🎓</span><strong>STUDENT<br>MARKETPLACE</strong></a>
+    <h1>Demo Checkout</h1>
+  </header>
+  <main class="checkout-layout">
+    <form class="checkout-form">
+      <section><h2>Contact</h2><label><input type="email" placeholder="Email Address" required></label></section>
+      <section><h2>Delivery</h2>
+        <label><select><option>Country / Region</option><option>Pakistan</option></select></label>
+        <div class="split-fields"><input placeholder="First Name"><input placeholder="Last Name"></div>
+        <input placeholder="Address"><div class="split-fields"><input placeholder="City"><input placeholder="Postal Code"></div>
+        <label class="check-label"><input type="checkbox"> Save this info for future</label>
+      </section>
+      <section><h2>Payment</h2><label><select><option>Credit Card</option></select></label>
+        <input placeholder="Card Number"><div class="split-fields"><input placeholder="Expiration Date"><input placeholder="Security Code"></div>
+        <input placeholder="Card Holder Name"><label class="check-label"><input type="checkbox"> Save this info for future</label>
+      </section>
+      <a class="pay-button" href="order-success.html">Pay Now</a>
+    </form>
+    <aside class="order-summary">
+      <div class="summary-product"><div>💻</div><p><strong>MacBook</strong><small>Rs. 200000</small></p></div>
+      <div class="discount"><input placeholder="Discount code"><button type="button">Apply</button></div>
+      <dl><dt>Subtotal</dt><dd>2 lac</dd><dt>Shipping</dt><dd>Free</dd><dt class="total">Total</dt><dd class="total">2 lac</dd></dl>
+    </aside>
+  </main>
+</body>
+</html>
