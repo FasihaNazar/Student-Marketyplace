@@ -194,6 +194,102 @@ a { color: inherit; }
 .simple-auth { grid-template-columns: 1fr; max-width: 720px; min-height: 480px; }
 .simple-auth .form-panel { align-content: center; }
 
+.recovery-panel,
+.confirmation-panel { align-content: center; }
+
+.recovery-form h2 {
+  margin: 0 0 54px;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.recovery-form .field-grid { gap: 18px; }
+.recovery-form .field { margin-bottom: 24px; }
+.recovery-form .field input { border-width: 0 0 1px; border-radius: 0; padding: 0 2px; background: transparent; }
+
+.dark-action {
+  width: 82%;
+  height: 52px;
+  border-radius: 5px;
+  background: #090909;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  margin-top: 28px;
+}
+
+.dark-action:hover { background: var(--primary-dark); }
+.recovery-form .auth-switch { margin-top: 8px; font-size: 13px; }
+
+.confirmation-form h2 {
+  margin: 0 0 54px;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.confirmation-form .field input {
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: transparent;
+  padding: 0 2px;
+}
+
+.confirmation-form .dark-action { width: 82%; margin-top: 30px; }
+.resend-copy { text-align: center; font-size: 12px; color: #77747d; }
+.resend-copy a { color: #6555d8; text-decoration: none; }
+
+.role-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 103% 7%, rgba(109,40,217,.12) 0 8%, transparent 8.2%),
+    radial-gradient(circle at 100% 100%, rgba(109,40,217,.16) 0 12%, transparent 12.2%),
+    linear-gradient(135deg, #efefff 0%, #dedbfb 100%);
+  position: relative;
+}
+
+.role-back {
+  position: absolute;
+  left: 24px;
+  top: 20px;
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border: 5px solid #111;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  text-decoration: none;
+  font-size: 38px;
+  line-height: 1;
+  z-index: 2;
+}
+
+.role-main { width: min(980px, calc(100% - 40px)); margin: 0 auto; padding: 32px 0 60px; }
+.role-heading { text-align: center; }
+.role-heading h1 { margin: 0 0 12px; color: #29234f; font-size: clamp(34px, 4.4vw, 58px); letter-spacing: .02em; }
+.role-heading h1 span { color: #4935bd; }
+.heading-rule { width: 90px; height: 3px; background: #8d7ee8; margin: 0 auto 28px; }
+.role-heading h2 { margin: 0; font-size: 32px; color: #55505d; }
+.role-heading p { margin: 8px 0 28px; color: #68656e; font-size: 18px; }
+.role-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px; max-width: 850px; margin: 0 auto; }
+.role-card { background: #fff; border-radius: 24px; padding: 22px 48px 28px; text-align: center; box-shadow: 0 20px 45px rgba(58,48,110,.12); }
+.role-icon { width: 92px; height: 92px; display: grid; place-items: center; margin: 0 auto 12px; border-radius: 50%; background: #dcd9ff; font-size: 50px; }
+.role-card h3 { margin: 0 0 12px; color: #4935bd; font-size: 32px; }
+.role-description { margin: 0 auto 18px; color: #55505d; font-size: 15px; border-bottom: 1px solid #bcbac2; padding-bottom: 15px; }
+.role-options { display: grid; gap: 12px; text-align: left; margin: 18px 0 24px; }
+.role-options p { margin: 0; display: flex; align-items: center; gap: 16px; font-weight: 700; color: #55505d; }
+.role-options p span { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: #4b31b9; color: #fff; }
+.role-button { height: 52px; display: flex; align-items: center; justify-content: center; gap: 18px; border-radius: 11px; background: #5a32dc; color: #fff; text-decoration: none; font-size: 18px; font-weight: 700; }
+.role-button b { font-size: 30px; line-height: 1; }
+.role-button:hover { background: var(--primary-dark); }
+
 @media (max-width: 900px) {
   .landing { grid-template-columns: 1fr; align-items: start; }
   .landing-copy { padding: 70px 28px 20px; }
@@ -209,6 +305,8 @@ a { color: inherit; }
   .feature p { font-size: 13px; }
   .form-panel { padding: 35px 6%; }
   .form-heading h2 { font-size: 31px; }
+  .role-grid { gap: 24px; }
+  .role-card { padding: 22px 30px 28px; }
 }
 
 @media (max-width: 680px) {
@@ -245,4 +343,16 @@ a { color: inherit; }
   .signin-panel { min-height: 510px; }
   .signin-form h2 { margin-bottom: 55px; }
   .simple-auth { display: grid; }
+  .recovery-form h2, .confirmation-form h2 { margin-bottom: 35px; }
+  .recovery-form .field-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .dark-action, .confirmation-form .dark-action { width: 100%; }
+  .role-page { overflow-y: auto; }
+  .role-back { width: 48px; height: 48px; left: 12px; top: 12px; font-size: 30px; border-width: 4px; }
+  .role-main { width: calc(100% - 24px); padding-top: 78px; }
+  .role-heading h1 { font-size: 34px; }
+  .role-heading h2 { font-size: 24px; }
+  .role-heading p { font-size: 15px; }
+  .role-grid { grid-template-columns: 1fr; gap: 18px; }
+  .role-card { padding: 18px 28px 24px; }
+  .role-icon { width: 78px; height: 78px; font-size: 42px; }
 }
