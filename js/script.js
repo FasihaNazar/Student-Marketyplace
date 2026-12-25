@@ -55,4 +55,33 @@ document.querySelectorAll(".catalog-search").forEach((searchLabel) => {
       card.hidden = !card.textContent.toLowerCase().includes(query);
     });
   });
+
+  document.querySelectorAll("[data-image-input]").forEach((input) => {
+    input.addEventListener("change", () => {
+      const file = input.files && input.files[0];
+      const preview = input.closest(".image-upload").querySelector(".upload-preview");
+
+      if (!file) return;
+      if (!["image/jpeg", "image/png"].includes(file.type)) {
+        alert("Please choose a JPG or PNG image.");
+        input.value = "";
+        return;
+      }
+      if (file.size > 5 * 1024 * 1024) {
+        alert("Image must be 5MB or smaller.");
+        input.value = "";
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.addEventListener("load", () => {
+        preview.innerHTML = "";
+        const image = document.createElement("img");
+        image.src = reader.result;
+        image.alt = "Selected upload preview";
+        preview.appendChild(image);
+      });
+      reader.readAsDataURL(file);
+    });
+  });
 });

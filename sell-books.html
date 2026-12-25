@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sell Books - Student Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="seller-form-page">
+  <a class="round-back seller-back" href="seller-portal.html" aria-label="Back">←</a>
+  <header class="seller-logo catalog-logo"><span>🎓</span><strong>STUDENT<br>MARKETPLACE</strong></header>
+  <main class="seller-form-layout">
+    <h1>Seller Portal</h1>
+    <h2>Sell Books</h2>
+    <p>Fill in the details below to list your book</p>
+    <form class="seller-form">
+      <div class="seller-fields">
+        <label>Book Name:<input name="bookName" required></label>
+        <label>Author Name:<input name="author" required></label>
+        <label>Condition:<input name="condition" placeholder="used or new?" required></label>
+        <label>Price:<input name="price" type="number" required></label>
+        <label>Contact Number:<input name="phone" type="tel" required></label>
+      </div>
+      <label class="image-upload">
+        <strong>Book Image</strong>
+        <input type="file" accept="image/jpeg,image/png" data-image-input>
+        <span class="upload-preview">☁<small>Upload Image<br>JPG, PNG (Max. 5MB)</small></span>
+      </label>
+    </form>
+    <a class="seller-submit" href="submit-success.html">Submit Book</a>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
